@@ -1,0 +1,202 @@
+.top-offer-bar {
+  background-color: #000;
+  color: white;
+  font-size: 14px;
+  padding: 5px 0;
+  text-align: center;
+}
+
+.navbar .nav-link {
+  color: black !important;
+  font-weight: 500;
+  margin: 0 10px;
+}
+
+.search-bar input {
+  border-radius: 20px;
+  padding: 5px 20px;
+}
+
+.checkout-section {
+      padding: 60px 0;
+    }
+
+    .billing-form {
+      background: #fff;
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .billing-form label {
+      font-weight: 500;
+      margin-bottom: 5px;
+    }
+
+    .billing-form .form-control {
+      border-radius: 8px;
+      padding: 10px 14px;
+    }
+
+    .form-check-input {
+      margin-top: 5px;
+    }
+
+    .order-summary {
+      background: #fff;
+      padding: 35px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .order-summary img {
+      width: 45px;
+      height: 45px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .order-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .order-item .details {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .payment-icons img {
+      height: 26px;
+      margin-right: 6px;
+    }
+
+    .input-group input {
+      border-radius: 8px 0 0 8px;
+    }
+
+    .input-group .btn {
+      border-radius: 0 8px 8px 0;
+    }
+
+    .btn-checkout {
+      background-color: #dc3545;
+      color: #fff;
+      font-weight: 500;
+      border-radius: 8px;
+      padding: 10px;
+      margin-top: 10px;
+      width: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .order-summary {
+        margin-top: 30px;
+      }
+    }
+
+.footer-section {
+font-size: 0.9rem;
+background-color: #000;
+color: #fff;
+padding-top: 60px;
+padding-bottom: 40px;
+}
+
+.footer-section h5,
+.footer-section h6 {
+font-weight: 700;
+font-size: 1.2rem;
+}
+
+.footer-section p,
+.footer-section li {
+margin-bottom: 8px;
+color: #ccc;
+}
+
+.footer-form {
+border: 1px solid #fff;
+border-radius: 4px;
+overflow: hidden;
+margin-top: 10px;
+max-width: 260px;
+}
+
+.footer-form input {
+background-color: transparent;
+color: #fff;
+border: none;
+padding: 10px;
+width: 100%;
+}
+
+.footer-form input::placeholder {
+color: #aaa;
+}
+
+.footer-form button {
+background-color: #fff;
+color: #000;
+border: none;
+padding: 0 12px;
+}
+
+.footer-form button i {
+font-size: 1rem;
+}
+
+.social-icons a i {
+font-size: 1.2rem;
+color: #fff;
+margin-right: 15px;
+transition: 0.3s ease;
+}
+
+.social-icons a i:hover {
+color: #ff4d4d;
+}
+
+.footer-section ul {
+padding-left: 0;
+list-style: none;
+line-height: 1.8;
+}
+
+.footer-section ul a {
+color: #ccc;
+text-decoration: none;
+}
+
+.footer-section ul a:hover {
+color: #fff;
+}
+
+.footer-section hr {
+border-color: #333;
+margin-top: 40px;
+margin-bottom: 15px;
+}
+
+.footer-section p.text-center {
+font-size: 0.85rem;
+color: #777;
+margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+.footer-section {
+  text-align: center;
+}
+
+.footer-form {
+  margin: 0 auto 15px;
+}
+
+.social-icons {
+  justify-content: center;
+}
+}
